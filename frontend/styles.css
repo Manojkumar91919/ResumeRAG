@@ -1,0 +1,70 @@
+/* Modern dashboard theme for Streamlit */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+}
+
+/* Chat bubble styles */
+.user-bubble {
+    background-color: #2b313e;
+    color: white;
+    padding: 15px;
+    border-radius: 15px 15px 0px 15px;
+    margin: 10px 0;
+    max-width: 80%;
+    align-self: flex-end;
+    float: right;
+    clear: both;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.ai-bubble {
+    background-color: #f0f2f6;
+    color: #1e1e1e;
+    padding: 15px;
+    border-radius: 15px 15px 15px 0px;
+    margin: 10px 0;
+    max-width: 80%;
+    align-self: flex-start;
+    float: left;
+    clear: both;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+    background-color: #1e1e2f;
+    color: #ffffff;
+}
+
+[data-testid="stSidebar"] h1, 
+[data-testid="stSidebar"] h2, 
+[data-testid="stSidebar"] h3, 
+[data-testid="stSidebar"] p, 
+[data-testid="stSidebar"] label {
+    color: #ffffff !important;
+}
+
+/* Inputs styling */
+.stTextInput input, .stFileUploader {
+    border-radius: 8px !important;
+    border: 1px solid #d1d5db !important;
+}
+
+/* Clearfix for chat messages */
+.chat-container::after {
+    content: "";
+    clear: both;
+    display: table;
+}
+
+/* Status text */
+.status-success {
+    color: #10b981;
+    font-weight: 600;
+}
+.status-error {
+    color: #ef4444;
+    font-weight: 600;
+}
